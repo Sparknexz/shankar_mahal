@@ -1,0 +1,66 @@
+[
+  {
+    "id": "gal-1",
+    "title": "Grand Mandapam Sanctuary",
+    "category": "Marriage Hall",
+    "src": "/images/conceptual/hero-mandapam.jpg",
+    "caption": "Conceptual Visual — Grand South Indian wedding mandapam ambience with temple gold & maroon florals",
+    "isConceptual": true
+  },
+  {
+    "id": "gal-2",
+    "title": "850-Seat Ceremonial Hall",
+    "category": "Marriage Hall",
+    "src": "/images/conceptual/main-marriage-hall.jpg",
+    "caption": "Conceptual Visual — Spacious main hall seating arrangement facing the wedding stage",
+    "isConceptual": true
+  },
+  {
+    "id": "gal-3",
+    "title": "Traditional Kalyana Stage",
+    "category": "Stage & Decor",
+    "src": "/images/conceptual/wedding-stage-detail.jpg",
+    "caption": "Conceptual Visual — Jasmine, marigold, and brass bell stage styling",
+    "isConceptual": true
+  },
+  {
+    "id": "gal-4",
+    "title": "Small A/C Hall",
+    "category": "Small A/C Hall",
+    "src": "/images/conceptual/small-ac-hall.jpg",
+    "caption": "Conceptual Visual — 200-seat air-conditioned hall for betrothals and intimate functions",
+    "isConceptual": true
+  },
+  {
+    "id": "gal-5",
+    "title": "Banana-Leaf Dining Hall",
+    "category": "Dining & Bhavan",
+    "src": "/images/conceptual/shankar-bhavan-dining.jpg",
+    "caption": "Conceptual Visual — Traditional 300-seat dining & Shankar Bhavan culinary presentation",
+    "isConceptual": true
+  },
+  {
+    "id": "gal-6",
+    "title": "Family A/C Guest Suite",
+    "category": "Rooms & Campus",
+    "src": "/images/conceptual/guest-suite.jpg",
+    "caption": "Conceptual Visual — Peaceful A/C accommodation for wedding families",
+    "isConceptual": true
+  },
+  {
+    "id": "gal-7",
+    "title": "Vinayagar Temple & Courtyard",
+    "category": "Rooms & Campus",
+    "src": "/images/conceptual/temple-courtyard.jpg",
+    "caption": "Conceptual Visual — Auspicious on-premise Vinayagar temple and arrival courtyard",
+    "isConceptual": true
+  },
+  {
+    "id": "gal-8",
+    "title": "Evening Reception Lighting",
+    "category": "Stage & Decor",
+    "src": "/images/conceptual/cta-evening-reception.jpg",
+    "caption": "Conceptual Visual — Dusk reception courtyard illuminated with brass lamps",
+    "isConceptual": true
+  }
+]

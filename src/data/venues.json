@@ -1,0 +1,83 @@
+[
+  {
+    "slug": "main-marriage-hall",
+    "name": "Main Marriage Hall",
+    "subtitle": "Grand Ceremonial Mandapam",
+    "tagline": "Designed for sacred Muhurthams, grand receptions, and multi-generational gatherings in the heart of Erode.",
+    "seatingCapacity": "850 Chairs",
+    "diningCapacity": "300 Seats (Cooking for 2,000)",
+    "peakCapacity": "Up to 2,000 Peak Hour Guests",
+    "heroImage": "/images/conceptual/main-marriage-hall.jpg",
+    "secondaryImage": "/images/conceptual/wedding-stage-detail.jpg",
+    "isConceptual": true,
+    "highlights": [
+      "850-chair main ceremonial hall seating",
+      "Dedicated A/C Bride & Groom rooms",
+      "300-seat dining hall with 2,000-guest cooking facilities",
+      "3 A/C guest rooms (attached bath & heater) + 4 ordinary rooms",
+      "200-member dormitory hall for visiting families",
+      "On-premise Vinayagar temple, car parking & generator backup"
+    ],
+    "suitableEvents": [
+      "Marriage",
+      "Reception",
+      "Betrothal",
+      "Puberty Function",
+      "Large Community Gatherings"
+    ],
+    "overview": "Built in 1990 by S. Periasamy and carefully maintained by Shankar, the Main Marriage Hall is Shankar Mahal's flagship space on Perundurai Road. Its generous 850-chair auditorium, dedicated A/C bridal suite, and high-capacity kitchen built for 2,000 guests allow families to host full-scale traditional weddings with ease."
+  },
+  {
+    "slug": "small-ac-hall",
+    "name": "Small A/C Hall",
+    "subtitle": "Intimate Air-Conditioned Pavilion",
+    "tagline": "Climate-controlled elegance tailored for betrothals, puberty functions, milestone birthdays, and executive meetings.",
+    "seatingCapacity": "200 Seats",
+    "diningCapacity": "120 People at One Time",
+    "peakCapacity": "200 Guests",
+    "heroImage": "/images/conceptual/small-ac-hall.jpg",
+    "secondaryImage": "/images/conceptual/guest-suite.jpg",
+    "isConceptual": true,
+    "highlights": [
+      "200-seat air-conditioned function hall",
+      "2 separate A/C rooms for hosts and VIP guests",
+      "Dedicated dining hall for 120 guests per batch",
+      "On-premise car parking & generator backup",
+      "Easy 100m walk from Palayapalayam bus stop"
+    ],
+    "suitableEvents": [
+      "Betrothal",
+      "Puberty Function",
+      "Intimate Reception",
+      "Meetings & Conferences",
+      "Family Celebrations"
+    ],
+    "overview": "For families seeking comfort and intimacy without sacrificing central Erode convenience, the Small A/C Hall pairs a 200-seat air-conditioned hall with two separate A/C rooms and a dedicated 120-seat dining space."
+  },
+  {
+    "slug": "shankar-bhavan",
+    "name": "Shankar Bhavan",
+    "subtitle": "Culinary & Small Function Hall",
+    "tagline": "Traditional South Indian hospitality — hosting 150-guest functions alongside daily afternoon dining and marriage catering orders.",
+    "seatingCapacity": "150 People",
+    "diningCapacity": "Daily Afternoon Food & Marriage Orders",
+    "peakCapacity": "150 Guests",
+    "heroImage": "/images/conceptual/shankar-bhavan-dining.jpg",
+    "secondaryImage": "/images/conceptual/temple-courtyard.jpg",
+    "isConceptual": true,
+    "highlights": [
+      "150-person capacity for small functions",
+      "Daily afternoon food service available",
+      "Marriage food orders undertaken",
+      "Central Perundurai Road location in Erode",
+      "Seamless coordination with Main Hall & Small A/C Hall events"
+    ],
+    "suitableEvents": [
+      "Small Functions",
+      "Marriage Catering Orders",
+      "Family Luncheons",
+      "Pre-Wedding Gatherings"
+    ],
+    "overview": "Shankar Bhavan anchors the culinary heart of the campus—serving daily afternoon meals, fulfilling bespoke marriage food orders, and offering an inviting 150-person space for intimate family functions."
+  }
+]

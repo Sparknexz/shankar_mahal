@@ -1,0 +1,55 @@
+{
+  "brandName": "Shankar Mahal",
+  "establishedYear": 1990,
+  "founder": "S. Periasamy",
+  "custodian": "Shankar (Son of Periasamy.S)",
+  "tagline": "Where Traditions Meet Timeless Celebrations.",
+  "address": {
+    "line1": "#101, Sangu Nagar Corner, Perundurai Road",
+    "city": "Erode",
+    "postalCode": "638 009",
+    "state": "Tamil Nadu",
+    "country": "INDIA",
+    "full": "#101, Sangu Nagar Corner, Perundurai Road, Erode 638 009, Tamil Nadu (INDIA)"
+  },
+  "contact": {
+    "office": "+91 424 2273279",
+    "officeHref": "tel:+914242273279",
+    "mobile": "+91 98431 98889",
+    "mobileHref": "tel:+919843198889",
+    "whatsappNumber": "919843198889",
+    "email": "MahalShankar@gmail.com"
+  },
+  "map": {
+    "directionsUrl": "https://maps.app.goo.gl/?link=https://goo.gl/maps/8PEZrcz7S6L2",
+    "embedUrl": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d31296.42589244977!2d77.6823268!3d11.3308196!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba96f1e27b421a3%3A0x256cf9d84994322f!2sShankar%20Mahal!5e0!3m2!1sen!2sin!4v1686983405757!5m2!1sen!2sin"
+  },
+  "connectivity": [
+    {
+      "label": "Palayapalayam Bus Stop",
+      "distance": "100 meters (5 mins walk)",
+      "detail": "Bus No. 9, 12, 12A, 12B, 31"
+    },
+    {
+      "label": "Erode Bus Stand",
+      "distance": "3.0 km",
+      "detail": "Direct access via Perundurai Road"
+    },
+    {
+      "label": "Erode City Junction",
+      "distance": "4.1 km",
+      "detail": "Major railway hub"
+    },
+    {
+      "label": "Salem Airport",
+      "distance": "71 km",
+      "detail": "Regional domestic connectivity"
+    },
+    {
+      "label": "Coimbatore International Airport",
+      "distance": "89 km",
+      "detail": "Domestic & international arrivals"
+    }
+  ],
+  "demoNotice": "Unofficial website concept prepared by Sparknexz for business demonstration purposes."
+}

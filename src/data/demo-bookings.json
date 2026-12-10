@@ -1,0 +1,115 @@
+{
+  "disclaimer": "Demo Mode — Sample Data. All dates, customers, and payment figures below are fictional placeholders for Sparknexz demonstration purposes.",
+  "calendarEvents": [
+    { "date": "2026-12-14", "venue": "Main Marriage Hall", "status": "booked", "label": "Sample: Muhurtham Booking" },
+    { "date": "2026-12-15", "venue": "Main Marriage Hall", "status": "booked", "label": "Sample: Reception" },
+    { "date": "2026-12-18", "venue": "Small A/C Hall", "status": "pending", "label": "Sample: Betrothal Hold" },
+    { "date": "2026-12-20", "venue": "Main Marriage Hall", "status": "booked", "label": "Sample: Wedding" },
+    { "date": "2026-12-21", "venue": "Shankar Bhavan", "status": "booked", "label": "Sample: Family Function" },
+    { "date": "2026-12-24", "venue": "Small A/C Hall", "status": "pending", "label": "Sample: Enquiry Hold" },
+    { "date": "2026-12-27", "venue": "Main Marriage Hall", "status": "booked", "label": "Sample: Muhurtham" },
+    { "date": "2026-12-28", "venue": "Main Marriage Hall", "status": "booked", "label": "Sample: Wedding" }
+  ],
+  "bookings": [
+    {
+      "id": "SM-DEMO-101",
+      "customerName": "Karthikeyan Natarajan (Sample)",
+      "phone": "+91 98422 00101",
+      "venue": "Main Marriage Hall",
+      "eventType": "Marriage",
+      "startDate": "2026-12-14",
+      "endDate": "2026-12-15",
+      "guestCount": 800,
+      "status": "Confirmed",
+      "totalAmount": 145000,
+      "advancePaid": 75000
+    },
+    {
+      "id": "SM-DEMO-102",
+      "customerName": "Meenakshi Sundaram (Sample)",
+      "phone": "+91 98422 00102",
+      "venue": "Small A/C Hall",
+      "eventType": "Betrothal",
+      "startDate": "2026-12-18",
+      "endDate": "2026-12-18",
+      "guestCount": 180,
+      "status": "Pending",
+      "totalAmount": 42000,
+      "advancePaid": 15000
+    },
+    {
+      "id": "SM-DEMO-103",
+      "customerName": "Senthil Kumar R. (Sample)",
+      "phone": "+91 98422 00103",
+      "venue": "Main Marriage Hall",
+      "eventType": "Marriage",
+      "startDate": "2026-12-20",
+      "endDate": "2026-12-20",
+      "guestCount": 850,
+      "status": "Confirmed",
+      "totalAmount": 160000,
+      "advancePaid": 100000
+    },
+    {
+      "id": "SM-DEMO-104",
+      "customerName": "Anitha Balasubramanian (Sample)",
+      "phone": "+91 98422 00104",
+      "venue": "Shankar Bhavan",
+      "eventType": "Small Function",
+      "startDate": "2026-12-21",
+      "endDate": "2026-12-21",
+      "guestCount": 130,
+      "status": "Confirmed",
+      "totalAmount": 28000,
+      "advancePaid": 28000
+    },
+    {
+      "id": "SM-DEMO-105",
+      "customerName": "Prakash Velusamy (Sample)",
+      "phone": "+91 98422 00105",
+      "venue": "Main Marriage Hall",
+      "eventType": "Marriage",
+      "startDate": "2026-12-27",
+      "endDate": "2026-12-28",
+      "guestCount": 950,
+      "status": "Confirmed",
+      "totalAmount": 175000,
+      "advancePaid": 90000
+    }
+  ],
+  "enquiries": [
+    {
+      "id": "ENQ-201",
+      "name": "Aravindhan P. (Sample)",
+      "phone": "+91 98422 00201",
+      "venue": "Main Marriage Hall",
+      "eventType": "Marriage",
+      "preferredDate": "2027-01-22",
+      "guests": 750,
+      "status": "New",
+      "notes": "Requires 3 A/C rooms + dormitory for outstation guests."
+    },
+    {
+      "id": "ENQ-202",
+      "name": "Deepika M. (Sample)",
+      "phone": "+91 98422 00202",
+      "venue": "Small A/C Hall",
+      "eventType": "Puberty Function",
+      "preferredDate": "2026-12-24",
+      "guests": 190,
+      "status": "Visit Scheduled",
+      "notes": "Visiting Perundurai Road campus on Friday 4 PM."
+    },
+    {
+      "id": "ENQ-203",
+      "name": "Erode Textile Assoc. (Sample)",
+      "phone": "+91 98422 00203",
+      "venue": "Small A/C Hall",
+      "eventType": "Meetings",
+      "preferredDate": "2027-01-10",
+      "guests": 140,
+      "status": "Quoted",
+      "notes": "Full-day annual meeting + Shankar Bhavan lunch."
+    }
+  ]
+}

@@ -1,26 +1,76 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --bg-ivory: #FAF6F0;
+  --bg-sand: #EDE3D5;
+  --bg-white: #FFFFFF;
+  --brand-maroon: #6B1D2F;
+  --brand-maroon-dark: #4E1321;
+  --brand-gold: #B8862D;
+  --brand-gold-light: #D4A94E;
+  --text-charcoal: #211C19;
+  --text-muted: #5A504A;
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-ivory: var(--bg-ivory);
+  --color-sand: var(--bg-sand);
+  --color-maroon: var(--brand-maroon);
+  --color-maroon-dark: var(--brand-maroon-dark);
+  --color-gold: var(--brand-gold);
+  --color-gold-light: var(--brand-gold-light);
+  --color-charcoal: var(--text-charcoal);
+  --color-muted: var(--text-muted);
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-sans: var(--font-jakarta), system-ui, -apple-system, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: auto;
+  background-color: var(--bg-ivory);
+  color: var(--text-charcoal);
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--bg-ivory);
+  color: var(--text-charcoal);
+  font-family: var(--font-jakarta), system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, .font-display {
+  font-family: var(--font-cormorant), Georgia, serif;
+}
+
+/* Subtle traditional silk-paper & temple-motif surface texture */
+.bg-ivory-textured {
+  background-color: #FAF6F0;
+  background-image:
+    radial-gradient(rgba(184, 134, 45, 0.055) 1px, transparent 0),
+    radial-gradient(rgba(107, 29, 47, 0.03) 1px, transparent 0);
+  background-size: 32px 32px;
+  background-position: 0 0, 16px 16px;
+}
+
+.bg-sand-textured {
+  background-color: #EDE3D5;
+  background-image: linear-gradient(
+    to bottom,
+    rgba(250, 246, 240, 0.35),
+    rgba(237, 227, 213, 0.9)
+  );
+}
+
+.gold-hairline {
+  border-color: rgba(184, 134, 45, 0.28);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
